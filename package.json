@@ -1,0 +1,64 @@
+{
+  "name": "axesslogistique-js-sdk",
+  "version": "1.0.0",
+  "description": "Official JavaScript SDK for Axess Logistique API - Tunisian logistics and delivery services",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rimraf dist",
+    "prepublishOnly": "npm run clean && npm run build",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "lint": "eslint src --ext .ts",
+    "lint:fix": "eslint src --ext .ts --fix",
+    "format": "prettier --write \"src/**/*.ts\"",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [
+    "axess",
+    "logistique",
+    "tunisia",
+    "logistics",
+    "delivery",
+    "pickup",
+    "shipping",
+    "api",
+    "sdk",
+    "typescript"
+  ],
+  "author": "Khalil Mejdi",
+  "license": "MIT",
+  "packageManager": "pnpm@10.12.1",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/axesslogistique/axesslogistique-js-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/axesslogistique/axesslogistique-js-sdk/issues"
+  },
+  "homepage": "https://github.com/axesslogistique/axesslogistique-js-sdk#readme",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.11.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.0.0",
+    "@types/node": "^20.19.11",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.0.0",
+    "jest": "^29.0.0",
+    "ts-jest": "^29.0.0",
+    "prettier": "^3.0.0",
+    "rimraf": "^5.0.0",
+    "typescript": "^5.0.0"
+  }
+}
