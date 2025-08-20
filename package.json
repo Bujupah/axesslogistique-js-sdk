@@ -1,7 +1,7 @@
 {
   "name": "axesslogistique-js-sdk",
   "version": "1.0.0",
-  "description": "Unofficial JavaScript SDK for Axess Logistique API - Tunisian logistics and delivery services",
+  "description": "Unofficial JavaScript SDK for Axess Logistique API - Tunisian logistics and delivery services (GitHub hosted)",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "files": [
